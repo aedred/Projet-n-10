@@ -12,11 +12,10 @@
 
 <p align="center">Photo d'écran du Raspberry Pi Imager</p>
 
+
   J'y ai branché la caméra qui nous a été fourni et réussi à obtenir un retour sur ordinateur via le navigateur (wifi).
   
   <img width="4000" height="1848" alt="image" src="https://github.com/user-attachments/assets/8cea12df-59ef-4fc1-8387-3ed5ab8ab772" />
-
-  
 
   Nous avons reçu l'essentiel du matériel nécessaire à faire fonctionner notre projet, en conséquence de quoi j'ai décidé de faire le point sur ce qu'il nous reste à faire.
 
