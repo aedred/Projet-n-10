@@ -15,6 +15,8 @@
   J'y ai branché la caméra qui nous a été fourni et réussi à obtenir un retour sur ordinateur via le navigateur (wifi).
   
 <img width="4000" height="1848" alt="image" src="https://github.com/user-attachments/assets/93baf7cf-d9dc-4b95-8d9f-6a7ca1a72cbb" />
+<p align="center"></p>
+
 <img width="4000" height="1848" alt="image" src="https://github.com/user-attachments/assets/8cea12df-59ef-4fc1-8387-3ed5ab8ab772" />
 <img width="4000" height="1848" alt="image" src="https://github.com/user-attachments/assets/3debf366-d12a-4ce8-9215-f885251cd5e7" />
 
