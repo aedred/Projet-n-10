@@ -8,13 +8,16 @@
 
   Nous avons reçu la Raspberry Pi 5, j'ai donc pu écrire l'OS associée sur la carte SD pour y mener quelques tests.
 
-  
-  
-  Nous avons reçu l'essentiel du matériel nécessaire à faire fonctionner notre projet, en conséquence de quoi j'ai décidé de
-
 <img width="1024" height="723" alt="639319798522283130" src="https://github.com/user-attachments/assets/64eb803d-543f-4005-a236-4cf95aaa34ac" />
 
 <p align="center">Photo d'écran du Raspberry Pi Imager</p>
+
+  <img width="4000" height="1848" alt="image" src="https://github.com/user-attachments/assets/8cea12df-59ef-4fc1-8387-3ed5ab8ab772" />
+
+  
+  Nous avons reçu l'essentiel du matériel nécessaire à faire fonctionner notre projet, en conséquence de quoi j'ai décidé de
+
+
   
   En regardant sur internet j'ai saisi quelques principes, coder de manière segmentée les différentes fonctions par exemple, mais je pense aller au club de robotique du vendredi soir, c'est-à-dire dès soir, afin de comprendre avec plus de profondeur quelle sera la démarche à suivre.
 
