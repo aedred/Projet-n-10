@@ -20,7 +20,7 @@
 
 <img width="4000" height="1848" alt="image" src="https://github.com/user-attachments/assets/8cea12df-59ef-4fc1-8387-3ed5ab8ab772" />
 
-<p align="center">Photo d'écran du Raspberry Pi Imager</p>
+<p align="center">Lancement du code de récupération et diffusion du flux vidéo</p>
 
 <img width="4000" height="1848" alt="image" src="https://github.com/user-attachments/assets/3debf366-d12a-4ce8-9215-f885251cd5e7" />
 
