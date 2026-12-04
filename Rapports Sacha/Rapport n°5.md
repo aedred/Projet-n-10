@@ -2,11 +2,15 @@
 
 ## Oral de présentation
 
-  Nous avons commencé par revoir notre présentation avec mon binôme puis l'avons effectué.
+  Nous avons commencé par revoir notre présentation avec mon binôme puis l'avons effectué. Je profite de cette section pour préciser que ce rapport concerne les deux séances d'aujourd'hui (matin et après-midi).
 
-## Initialisation carte Raspberry Pi 5 et code du robot
+## Initialisation carte Raspberry Pi 5 et point sur l'avancement du projet
 
-  Nous avons reçu la Raspberry Pi 5, j'ai donc pu écrire l'OS associée sur la carte SD. Suite à cela j'ai commencé à m'intéresser au code global du robot (comment nous allions relier les codes des différents modules).
+  Nous avons reçu la Raspberry Pi 5, j'ai donc pu écrire l'OS associée sur la carte SD pour y mener quelques tests.
+
+  
+  
+  Nous avons reçu l'essentiel du matériel nécessaire à faire fonctionner notre projet, en conséquence de quoi j'ai décidé de
 
 <img width="1024" height="723" alt="639319798522283130" src="https://github.com/user-attachments/assets/64eb803d-543f-4005-a236-4cf95aaa34ac" />
 
@@ -14,4 +18,3 @@
   
   En regardant sur internet j'ai saisi quelques principes, coder de manière segmentée les différentes fonctions par exemple, mais je pense aller au club de robotique du vendredi soir, c'est-à-dire dès soir, afin de comprendre avec plus de profondeur quelle sera la démarche à suivre.
 
-## Point sur
