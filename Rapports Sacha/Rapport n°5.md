@@ -6,4 +6,4 @@
 
 ## Code du robot
 
-  J'ai commencé à regarder comment nous pourrions organiser le code qui fera fonctionner notre robot: J'ai saisi les grands principes sur internet mais je pense aller au club de robotique du vendredi soir afin de comprendre avec plus de profondeur de quelle manière le faire.
+  J'ai commencé à regarder comment nous pourrions organiser le code qui fera fonctionner notre robot: J'ai saisi les grands principes sur internet mais je pense aller au club de robotique du vendredi soir, c'est-à-dire dès soir, afin de comprendre avec plus de profondeur de quelle manière le faire.
