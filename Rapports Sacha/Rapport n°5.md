@@ -13,3 +13,5 @@
 <p align="center">Photo d'écran du Raspberry Pi Imager</p>
   
   En regardant sur internet j'ai saisi quelques principes, coder de manière segmentée les différentes fonctions par exemple, mais je pense aller au club de robotique du vendredi soir, c'est-à-dire dès soir, afin de comprendre avec plus de profondeur quelle sera la démarche à suivre.
+
+## Point sur
