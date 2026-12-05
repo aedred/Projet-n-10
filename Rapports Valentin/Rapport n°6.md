@@ -12,3 +12,4 @@ Il a fallu réinstaller l'OS sur la carte SD de la Raspberry Pi. Ensuite, à l'a
 
 Grâce à cette expérimentation, j'ai pu constater que la Raspberry Pi 5 est nettement plus puissante que la version 3 : l'affichage des vidéos est plus fluide et le taux de détection des bouteilles est bien meilleur (moins d'oublis).
 
+J'ai également pu faire d'autres expériences en essayant de communiquer avec la carte directement depuis son module wifi ce qui permettrait une fois sur l'eau de la dirigé et de recevoir diverses informations notamment des images de la pollution 
