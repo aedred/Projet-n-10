@@ -14,7 +14,7 @@ Les deux premières impressions correspondent au socle qui se fixera aux flotteu
 <p align="center">
   <img width="400" alt="IMG_3040" src="https://github.com/user-attachments/assets/2dd12da4-ffb9-41ea-ad72-d231a6ad78d0" />
   <br>
-  <em>Figure 2 : Photo de des deux premières pièces </em>
+  <em>Figure 3 : Photo de des deux premières pièces </em>
 </p>
 
 
