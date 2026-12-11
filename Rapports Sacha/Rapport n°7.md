@@ -20,3 +20,10 @@
 - Moteurs qui s'occupe de mettre ces derniers en marche et est codé de manière à le faire de manière progressive (pour éviter des pics de tension qui pourraient abîmer le circuit),
 - Capteurs qui récupère les informations récoltées par les capteurs,
 - Communication qui s'occupe de renvoyer les données à la raspberry.
+
+  Ceci fait je suis passé à la partie installation sur les cartes.
+
+# Installation des codes et changement d'accès à la Raspberry
+
+  Une fois le code versé dans la Raspberry et l'Arduino j'ai décidé de trouver une alternative à notre moyen actuel pour accéder à la Raspberrry. En effet jusqu'ici nous devions passer soit par le terminal de l'ordinateur en connectant celui-ci et la carte sur le même réseau mais ce n'était pas pratique, une autre façon d'agir sur la carte a été d'y brancher un écran, un clavier et une souris mais ce n'est pas envisageable dans le futur.
+    J'ai donc décidé de trouver un moyen d'accéder au bureau fourni par l'OS de Raspberry depuis mon ordinateur en utilisant un serveur VLC
