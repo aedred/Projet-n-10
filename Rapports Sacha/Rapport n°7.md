@@ -25,6 +25,7 @@
 
 # Installation des codes et changement d'accès à la Raspberry
 
+  Installer les codes sur les cartes n'était pas complexe: il suffisait de bien les regrouper dans deux fichiers (un pour chaque carte) et les transférer soit par l'IDE d'Arduino soit par clé USB pour Raspberry. A noter cependant que les sous-programmes de la carte Arduino devaient être crées spécifiquement dans le dossier du programme arduino_mega pour qu'ils soient correctement appelés.
   Une fois le code versé dans la Raspberry et l'Arduino j'ai décidé de trouver une alternative à notre moyen actuel pour accéder à la Raspberrry. En effet jusqu'ici nous devions passer soit par le terminal de l'ordinateur en connectant celui-ci et la carte sur le même réseau mais ce n'était pas pratique, une autre façon d'agir sur la carte a été d'y brancher un écran, un clavier et une souris mais ce n'est pas envisageable dans le futur.
     J'ai donc décidé de trouver un moyen d'accéder au bureau fourni par l'OS de Raspberry depuis mon ordinateur en utilisant un serveur VNC: Ainsi nous pourrons avoir accès au bureau de la Raspberry et lancer le programme main.py sans avoir a connecter le robot à un autre appareil. Pour ce faire j'ai utilisé un logiciel nommé TigerVNC et ai saisi l'adresse IP de la carte pour m'y brancher. J'ai renouvelé l'expérience en configurant la carte en mode Hotspot, ce qui nous rend indépendant d'un wifi commun aux deux appareils lors de l'utilisation du robot.
 
