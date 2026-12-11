@@ -2,6 +2,10 @@
 
 # Objectif du jour
 
-Se décider de manière définitive sur la méthode pour organiser le code.
+  Se décider de manière définitive sur la méthode pour organiser le code.
 
   Après discussion avec M. Masson je pense abandonner l'idée d'utiliser ROS pour le robot: le système est apparemment trop complexe à prendre en main (du moins pour un 3A), je vais donc me pencher sur une architecture python modulaire.
+
+# Architecture modulaire
+
+  J'ai donc commencé à créer et réunir les différents codes. Ils s'organisent de la manière suivante: Pour la partie Raspberry un fichier main lancé lors de la mise en route du robot appelle toutes les fonctions lorsque nécessaire, parmi celles-ci il y a
