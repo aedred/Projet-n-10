@@ -8,4 +8,4 @@
 
 # Architecture modulaire
 
-  J'ai donc commencé à créer et réunir les différents codes. Ils s'organisent de la manière suivante: Pour la partie Raspberry un fichier main lancé lors de la mise en route du robot appelle toutes les fonctions lorsque nécessaire, parmi celles-ci il y a un programme config qui permet de stocker proprement les variables les plus importantes à connaître, le programme com_arduino 
+  J'ai donc commencé à créer et réunir les différents codes. Ils s'organisent de la manière suivante: Pour la partie Raspberry un fichier main lancé lors de la mise en route du robot appelle toutes les fonctions lorsque nécessaire, parmi celles-ci il y a un programme config qui permet de stocker proprement les variables les plus importantes à connaître, le programme com_arduino  qui assure la communication entre les deux cartes.
