@@ -30,3 +30,4 @@
 
 <img width="1903" height="1080" alt="639325953476792219" src="https://github.com/user-attachments/assets/6318da2b-c36f-4259-b4af-514a84d04025" />
 
+<p align="center">Aperçu du bureau de la Raspberry Pi depuis TigerVNC</p>
