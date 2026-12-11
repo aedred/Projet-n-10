@@ -8,7 +8,12 @@
 
 # Architecture modulaire
 
-  J'ai donc commencé à créer et réunir les différents codes. Ils s'organisent de la manière suivante: Pour la partie Raspberry un fichier main lancé lors de la mise en route du robot appelle toutes les fonctions lorsque nécessaire, parmi celles-ci il y a un programme config qui permet de stocker proprement les variables les plus importantes à connaître, le programme com_arduino  qui assure la communication entre les deux cartes, et le programme camera qui gère la capture de l'image, se verra intégrer la partie I.A., compressera l'image à 70% pour faciliter son transfert à l'utilisateur et l'enverra finalement.
+  J'ai donc commencé à créer et réunir les différents codes. Ils s'organisent de la manière suivante:
+  Pour la partie Raspberry:
+  - Un fichier main lancé lors de la mise en route du robot appelle toutes les fonctions lorsque nécessaire,
+  - config qui permet de stocker proprement les variables les plus importantes à connaître,
+  - com_arduino  qui assure la communication entre les deux cartes,
+  - camera qui gère la capture de l'image, se verra intégrer la partie I.A., compressera l'image à 70% pour faciliter son transfert à l'utilisateur et l'enverra finalement.
 
   Pour la partie Arduino j'ai codé les programmes suivants:
 - Un premier programme arduino_mega qui s'occupe de gérer l'ensemble des sous-programme (tout comme le main sur la raspberry),
