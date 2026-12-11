@@ -4,7 +4,7 @@
 
   Se décider de manière définitive sur la méthode pour organiser le code.
 
-  Je suis allé au club de robotique vendredi dernier pour me renseigner sur une manière d'accomplir cet objectif. Après discussion avec M. Masson je pense abandonner l'idée d'utiliser ROS pour le robot: le système est apparemment trop complexe à prendre en main (du moins pour un 3A), je vais donc me pencher sur une architecture python modulaire, c'est-à-dire un ensemble de sous-programme dirigés par un seul programme qui les gère tous.
+  Je suis allé au club de robotique vendredi dernier pour me renseigner auprès de M. Rallo sur une manière d'accomplir cet objectif: j'ai été orienté vers un ROS qui semnlait. Après discussion avec M. Masson je pense abandonner l'idée d'utiliser ROS pour le robot: le système est apparemment trop complexe à prendre en main (du moins pour un 3A), je vais donc me pencher sur une architecture python modulaire, c'est-à-dire un ensemble de sous-programme dirigés par un seul programme qui les gère tous.
 
 # Architecture modulaire
 
